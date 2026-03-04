@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import Navbar from "../components/Navbar"
 
 
 
@@ -6,7 +7,9 @@ import { useEffect, useState } from "react"
 export default function HomePage(){
     return (
         <div>
-            home
+            <Navbar>
+                home
+            </Navbar>
         </div>
     )
 }
